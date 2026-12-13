@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "802685765670",
+    "project_id": "androidfirebaseapp-696b0",
+    "storage_bucket": "androidfirebaseapp-696b0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:802685765670:android:49dcbd893879c1daf53ee7",
+        "android_client_info": {
+          "package_name": "id.ac.polbeng.gentaindianaluthfi.firebaseapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBbDxxpyiOZMXhP0CUi2Mak8QxNIZjGoL0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
